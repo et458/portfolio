@@ -92,4 +92,12 @@ I really enjoyed building the cardboard model. It's precisely to scale (1:20), a
 
 ## AI Usage Statement
 
-*To be completed.*
+I had never used GitHub before, so I used Claude AI to help me set up this portfolio.
+
+I used it for formatting: it wrote the project page file format, so it basically helped create the text layout, headings, and tables, which I didn't know how to do on github.
+
+I used it to upload my photos, resize videos, and convert the video to a format browsers can play. It also made the sideways gallery for my method pages.
+
+Also in general, when the site failed to build, I pasted the error message to it. It found the problem (for example: a missing space after a colon in my _config.yml file), and I fixed it myself. It also explained what was wrong every time.
+
+Finally, I also used it to help me recreate a similar Excel file from the in-class activity, but one that would execute the bridge calculations, so just help with Excel formatting and equations.
