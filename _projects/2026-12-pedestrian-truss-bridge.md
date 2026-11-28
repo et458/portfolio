@@ -3,8 +3,7 @@ layout: project
 title: Pedestrian Truss Bridge Design
 description: ENGRD 2020 design project. A 12 m pedestrian truss bridge, sized for minimum weight with a factor of safety of 2
 technologies:
-  - Statics (method of joints)
-  - Unit-load method for deflection
+  - Statics and solids of mechanics
   - Excel
 featured: true
 image: /assets/images/truss/model/model-side.jpg
