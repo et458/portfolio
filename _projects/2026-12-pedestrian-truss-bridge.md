@@ -3,7 +3,8 @@ layout: project
 title: Pedestrian Truss Bridge Design
 description: ENGRD 2020 design project. A 12 m pedestrian truss bridge, sized for minimum weight with a factor of safety of 2
 technologies:
-  - Statics and solids of mechanics
+  - Statics (method of joints)
+  - Unit-load method for deflection
   - Excel
 featured: true
 image: /assets/images/truss/model/model-side.jpg
@@ -42,6 +43,10 @@ My full hand-written method, page by page. I wrote every step in symbols, then p
 ## 3. Excel Calculations
 
 All of the calculations are in one Excel workbook that only uses formulas, so changing an input (height, material, tube size) updates every result: [**Download the design workbook (.xlsx)**]({{ '/assets/files/Truss_Bridge_Design.xlsx' | relative_url }})
+
+You can also look through the workbook right here (use the sheet tabs at the bottom):
+
+<iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fet458.github.io%2Fportfolio%2Fassets%2Ffiles%2FTruss_Bridge_Design.xlsx" width="100%" height="600" frameborder="0"></iframe>
 
 ---
 
