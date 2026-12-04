@@ -3,7 +3,7 @@ layout: project
 title: Converting a Car A/C System from R-134a to R-1234yf
 description: Thermodynamic analysis of what has to change when a car air-conditioning system switches to a low-GWP refrigerant.
 technologies: [Thermodynamics, Vapor-compression cycle, Refrigerant property tables]
-image: /assets/images/r1234yf-ts.png
+image: /assets/images/r1234yf-notes-04.jpg
 imagealt: T-s diagram of an R-1234yf refrigeration cycle showing the saturation dome, compression, condensation, throttling and evaporation.
 ---
 
@@ -13,7 +13,7 @@ Car manufacturers are moving from R-134a to R-1234yf because R-1234yf has a much
 
 I was given a full R-134a baseline and had to redo the whole cycle for R-1234yf using its property tables.
 
-![Schematic of the R-1234yf vapor-compression cycle with compressor, condenser, expansion valve and evaporator]({{ '/assets/images/r1234yf-schematic.png' | relative_url }})
+![Schematic of the R-1234yf vapor-compression cycle with compressor, condenser, expansion valve and evaporator]({{ '/assets/images/r1234yf-notes-03.jpg' | relative_url }})
 
 ## How I solved it
 
@@ -26,7 +26,7 @@ I modeled the system as an ideal vapor-compression cycle with a 75% efficient co
 
 The part that surprised me was step 3. For R-134a the ideal compressor exit is superheated, but for R-1234yf it lands just inside the saturation dome (quality 0.972). The superheated table didn't even go low enough in entropy, so I had to recognize that and use the saturation data instead. The real compressor's losses push the exit back out to superheated vapor at about 53°C.
 
-![T-s diagram showing the ideal compressor exit 2s inside the dome and the actual exit 2 just outside it]({{ '/assets/images/r1234yf-ts.png' | relative_url }})
+![T-s diagram showing the ideal compressor exit 2s inside the dome and the actual exit 2 just outside it]({{ '/assets/images/r1234yf-notes-04.jpg' | relative_url }})
 
 ## Results
 
