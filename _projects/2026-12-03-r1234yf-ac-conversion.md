@@ -28,6 +28,20 @@ The part that surprised me was step 3. For R-134a the ideal compressor exit is s
 
 ![T-s diagram showing the ideal compressor exit 2s inside the dome and the actual exit 2 just outside it]({{ '/assets/images/r1234yf-notes-04.jpg' | relative_url }})
 
+## R-1234yf State Table
+
+All values come from the R-1234yf property tables, at 5°C in the evaporator and 50°C in the condenser.
+
+| State | Where in the cycle | Phase | T (°C) | P (bar) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|---|---|---|---|---|---|---|---|
+| 1 | Compressor inlet | Saturated vapor | 5 | 3.731 | 366.52 | 1.5987 | 0.048235 |
+| 2s | Ideal compressor exit | Wet mixture, x = 0.972 | 50 | 13.023 | 388.59 | 1.5987 (= s₁) | |
+| 2 | Actual compressor exit | Superheated vapor | ≈ 53.1 | 13.023 | 395.94 | | |
+| 3 | Condenser exit | Saturated liquid | 50 | 13.023 | 269.85 | | |
+| 4 | Evaporator inlet | Wet mixture, x = 0.396 | 5 | 3.731 | 269.85 (= h₃) | | |
+
+Saturation values used: at 5°C, h<sub>f</sub> = 206.51 and h<sub>g</sub> = 366.52 kJ/kg. At 50°C, h<sub>g</sub> = 391.98 kJ/kg, s<sub>f</sub> = 1.2312 and s<sub>g</sub> = 1.6092 kJ/kg·K. Since s₁ = 1.5987 is less than s<sub>g</sub> at 50°C, the ideal exit 2s lands inside the dome. Only v₁ is needed, for the compressor inlet volume flow.
+
 ## Results
 
 | Quantity | R-134a | R-1234yf | Change |
